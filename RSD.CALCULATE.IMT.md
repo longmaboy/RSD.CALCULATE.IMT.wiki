@@ -1,8 +1,8 @@
 Technical Support
 
-Contact number: +8613779074512
+Contact email: faceresearch@163.comm
 
-Contact email: wlzkjcl913@21cn.comm
+Contact number: +8617521287837
 
 User registration and use APP privacy agreement
 
